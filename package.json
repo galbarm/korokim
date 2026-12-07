@@ -4,18 +4,18 @@
     "push-config": "gh secret set CONFIG_DEFAULT < config/default.ts"
   },
   "dependencies": {
-    "config": "latest",
-    "dayjs": "latest",
-    "escape-html": "latest",
-    "israeli-bank-scrapers": "latest",
-    "mongoose": "latest",
-    "nodemailer": "latest",
-    "winston": "latest"
+    "config": "^5.0.1",
+    "dayjs": "^1.11.23",
+    "escape-html": "^1.0.3",
+    "israeli-bank-scrapers": "^6.13.0",
+    "mongoose": "^9.13.2",
+    "nodemailer": "^10.6.4",
+    "winston": "^3.19.0"
   },
   "devDependencies": {
-    "@types/escape-html": "latest",
-    "@types/nodemailer": "latest",
-    "ts-node": "latest",
-    "typescript": "latest"
+    "@types/escape-html": "^1.0.4",
+    "@types/nodemailer": "^8.0.2",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
   }
 }
